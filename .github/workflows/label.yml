@@ -103,7 +103,7 @@ jobs:
       pull-requests: write # Needed to add comments to pull requests.
     steps:
       - name: Suggest release-note label
-        uses: peter-evans/create-or-update-comment@e8674b075228eee787fea43ef493e45ece1004c9 # v5.0.0
+        uses: peter-evans/create-or-update-comment@ee1792e7f5fa94c6de14b15cce9615664734c35d # v5.0.1
         if: toJSON(github.event.pull_request.labels.*.name) == '{}'
         with:
           issue-number: ${{ github.event.pull_request.number }}
@@ -129,7 +129,7 @@ jobs:
       pull-requests: write # Needed to add changelog files to pull requests.
     steps:
       - name: Create changelog fragment
-        uses: ansys/actions/doc-changelog@f5e1481b9c128197a30d1dc1dfc52b8cd6865555 # v11.1.5
+        uses: ansys/actions/doc-changelog@61245769300cc64a7cafb5d93f9546a96128072a # v11.2.3
         with:
           use-pull-request-title: true
           use-default-towncrier-config: true
